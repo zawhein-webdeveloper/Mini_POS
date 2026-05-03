@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+*.php diff=php
+*.blade.php diff=html
+*.css diff=css
+*.html diff=html
+*.js diff=javascript
+*.json diff=json
+*.md diff=markdown
+*.vue diff=html
+*.yml diff=yaml
+*.yaml diff=yaml

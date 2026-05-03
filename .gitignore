@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Root Composer (platform-only; dependencies live in backend/)
+/vendor/
+
+# IDE / tooling
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo

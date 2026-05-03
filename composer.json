@@ -1,0 +1,20 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "minipos/mini-pos",
+    "description": "Mini POS monorepo — Laravel API (backend) + Vue SPA (frontend)",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3"
+    },
+    "scripts": {
+        "backend:install": "composer install --working-dir=backend",
+        "backend:update": "composer update --working-dir=backend",
+        "backend:test": "composer test --working-dir=backend"
+    },
+    "config": {
+        "sort-packages": true,
+        "optimize-autoloader": true,
+        "preferred-install": "dist"
+    }
+}
